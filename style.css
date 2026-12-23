@@ -200,11 +200,7 @@ button {
 .ready .hfooter {
     opacity: 1;
 }
-.sborder {
-    width: 85%;
-    margin: 0 auto;
-    border-top: 1px solid rgba(0, 0, 0, 0.3);
-}
+
 .video {
     position: relative;
     width: 100%;
@@ -518,15 +514,14 @@ button {
 .atable {
     grid-area: table;
     margin-top: 28px;
-    border-top: 1px solid #141412;
-    border-bottom: 1px solid #141412;
+    border-top: 1px solid #cfcac0;
 }
 .trow {
     display: grid;
     grid-template-columns: 150px 1fr;
     align-items: center;
     gap: 16px;
-    padding: 12px 0;
+    padding: 13px 0;
     border-top: 1px solid #cfcac0;
     font-size: 15px;
 }
@@ -543,6 +538,7 @@ button {
         "ic lab"
         "ic txt";
     row-gap: 0;
+    padding-top: 25px;
 }
 .tl3 {
     grid-area: lab;
@@ -578,9 +574,12 @@ footer {
     background-color: #e5e8df;
 }
 .fline {
-    width: 100%;
+    width: min(920px, 100%);
+    margin-left: 0;
     border-top: 1px solid rgba(0, 0, 0, 0.15);
     margin-bottom: 110px;
+    position: relative;
+    top: 20px;
 }
 .fpair {
     font-family: "Space Grotesk", sans-serif;
@@ -981,6 +980,7 @@ footer {
     .atable {
         order: 2;
         margin-top: 28px;
+        margin-bottom: 28px;
     }
     .trow {
         grid-template-columns: 96px 1fr;
